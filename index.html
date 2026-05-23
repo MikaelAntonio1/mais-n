@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MAISÔN — Luxury Fashion</title>
+  <link rel="icon" href="images/2Az1W.jpg" type="image/png">
+  <meta name="description" content="MAISÔN — Loja de roupas premium. Estilo, sofisticação e exclusividade." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- LOADER -->
+  <div id="loader"><span>MAISÔN</span></div>
+
+  <!-- NAVBAR -->
+  <header id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="logo">MAISÔN</a>
+      <nav class="nav-links">
+        <a href="#products">Coleção</a>
+        <a href="#categories">Categorias</a>
+        <a href="#lookbook">Lookbook</a>
+        <a href="#newsletter">Contato</a>
+      </nav>
+      <div class="nav-icons">
+        <button aria-label="Buscar">⌕</button>
+        <button aria-label="Conta">♛</button>
+        <button id="cart-btn" aria-label="Carrinho">
+          ⛬ <span id="cart-count">0</span>
+        </button>
+        <button id="menu-toggle" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg" style="background-image:url('images/hero.jpg')"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="eyebrow">COLEÇÃO OUTONO / INVERNO 2026</p>
+      <h1>Elegância<br />Atemporal</h1>
+      <p class="hero-sub">Peças exclusivas para mulheres que definem o próprio estilo.</p>
+      <a href="#products" class="btn-primary">Explorar Coleção</a>
+    </div>
+
+  </section>
+
+  <!-- CATEGORIES -->
+  <section id="categories" class="section">
+    <div class="section-head">
+      <p class="eyebrow">CATEGORIAS</p>
+      <h2>Encontre seu estilo</h2>
+    </div>
+    <div class="categories-grid">
+      <a class="category-card" href="#products"><img src="images/cat-1.jpg" alt="Vestidos" />
+        <div class="cat-label">Vestidos</div>
+      </a>
+      <a class="category-card" href="#products"><img src="images/cat-2.jpg" alt="Casacos" />
+        <div class="cat-label">Casacos</div>
+      </a>
+      <a class="category-card" href="#products"><img src="images/cat-3.jpg" alt="Acessórios" />
+        <div class="cat-label">Acessórios</div>
+      </a>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products" class="section">
+    <div class="section-head">
+      <p class="eyebrow">NEW IN</p>
+      <h2>Coleção em destaque</h2>
+    </div>
+    <div class="products-grid" id="products-grid"></div>
+  </section>
+
+  <!-- PROMO BANNER -->
+  <section class="promo">
+    <div class="promo-bg" style="background-image:url('images/promo.jpg')"></div>
+    <div class="promo-overlay"></div>
+    <div class="promo-content">
+      <p class="eyebrow light">EDIÇÃO LIMITADA</p>
+      <h2>O luxo na sua forma mais pura</h2>
+      <a href="#products" class="btn-outline">Descobrir</a>
+    </div>
+  </section>
+
+  <!-- LOOKBOOK -->
+  <section id="lookbook" class="section">
+    <div class="section-head">
+      <p class="eyebrow">LOOKBOOK</p>
+      <h2>Inspirações</h2>
+    </div>
+    <div class="lookbook-grid">
+      <img src="images/look-1.jpg" alt="Look 1" />
+      <img src="images/look-2.jpg" alt="Look 2" />
+      <img src="images/look-3.jpg" alt="Look 3" />
+      <img src="images/look-4.jpg" alt="Look 4" />
+    </div>
+  </section>
+
+  <!-- BENEFITS -->
+  <section class="benefits">
+    <div class="benefit">
+      <h3>Frete Grátis</h3>
+      <p>Em compras acima de R$ 500</p>
+    </div>
+    <div class="benefit">
+      <h3>Parcele em 10x</h3>
+      <p>Sem juros no cartão</p>
+    </div>
+    <div class="benefit">
+      <h3>Troca Fácil</h3>
+      <p>Até 30 dias após a compra</p>
+    </div>
+    <div class="benefit">
+      <h3>Embalagem Premium</h3>
+      <p>Apresentação impecável</p>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section id="newsletter" class="newsletter">
+    <h2>Junte-se à MAISÔN</h2>
+    <p>Receba acesso antecipado a novas coleções e ofertas exclusivas.</p>
+    <form onsubmit="event.preventDefault(); alert('Obrigado por se inscrever!');">
+      <input type="email" placeholder="Seu melhor e-mail" required />
+      <button type="submit">Inscrever</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <h4 class="logo">MAISÔN</h4>
+        <p>Moda atemporal para mulheres modernas.</p>
+      </div>
+      <div>
+        <h5>Loja</h5>
+        <a href="#">Novidades</a><a href="#">Vestidos</a><a href="#">Casacos</a>
+      </div>
+      <div>
+        <h5>Ajuda</h5>
+        <a href="#">Contato</a><a href="#">Trocas</a><a href="#">Entregas</a>
+      </div>
+      <div>
+        <h5>Social</h5>
+        <a href="#">Instagram</a><a href="#">Pinterest</a><a href="#">TikTok</a>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 MAISÔN. Todos os direitos reservados.</div>
+  </footer>
+
+  <!-- CART DRAWER -->
+  <div id="cart-overlay"></div>
+  <aside id="cart-drawer">
+    <div class="cart-head">
+      <h3>Sacola</h3>
+      <button id="cart-close" aria-label="Fechar">✕</button>
+    </div>
+    <div id="cart-items"></div>
+    <div class="cart-foot">
+      <div class="cart-total"><span>Total</span><strong id="cart-total">R$ 0,00</strong></div>
+      <button class="btn-primary full" onclick="alert('Finalizando compra...')">Finalizar Compra</button>
+    </div>
+  </aside>
+
+  <!-- TOAST -->
+  <div id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
